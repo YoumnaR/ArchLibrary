@@ -1,0 +1,21 @@
+/* Login and sign up pages */
+.auth {
+  max-width: 27rem; margin: 3.5rem auto 4rem; padding: 2rem 2rem 1.75rem;
+  background: var(--paper);
+  border: 1px solid var(--line); outline: 1px solid var(--gold); outline-offset: -7px;
+  border-radius: 4px;
+  box-shadow: 0 3px 12px rgba(40, 25, 10, 0.18);
+}
+@media (max-width: 480px) { .auth { margin: 1.5rem 1rem 3rem; } }
+.auth h1 { margin: 0 0 0.4rem; font: 600 1.8rem/1.15 var(--display); letter-spacing: 0.03em; color: var(--maroon-dark); text-align: center; }
+.auth-intro { margin: 0 0 1.5rem; color: var(--muted); text-align: center; }
+.auth .field { margin-bottom: 1rem; }
+.hint { color: var(--muted); font-size: 0.95rem; font-style: italic; }
+.form-error { min-height: 1.5em; margin: 0 0 0.75rem; color: #8E1F1F; }
+.auth .btn { width: 100%; padding: 0.7rem 1rem; }
+.auth-alt { margin: 1.5rem 0 0; color: var(--muted); text-align: center; }
+.auth-alt a { color: var(--maroon); }
+
+/* Validation messages under each field */
+.field-error { min-height: 1.2em; color: #8E1F1F; font-size: 0.95rem; font-style: italic; }
+#login-form input[aria-invalid="true"], #signup-form input[aria-invalid="true"] { border-color: #8E1F1F; }

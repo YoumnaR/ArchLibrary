@@ -1,0 +1,70 @@
+/* Building detail page */
+.crumb { display: inline-block; margin-bottom: 1.25rem; color: var(--muted); font-style: italic; }
+.crumb:hover { color: var(--maroon); }
+
+.detail-head { display: flex; justify-content: space-between; align-items: end; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+.detail-head h1 { font-size: clamp(1.9rem, 5vw, 3rem); }
+.detail-place { margin: 0.4rem 0 0; color: var(--muted); font-size: 1.2rem; font-style: italic; }
+
+.detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(16rem, 1fr);
+  gap: 2rem 2.5rem; align-items: start;
+}
+@media (max-width: 860px) { .detail { grid-template-columns: 1fr; } }
+
+.figure {
+  aspect-ratio: 5 / 3;
+  border: 1px solid var(--forest-dark);
+  border-bottom: 4px solid var(--gold);
+  border-radius: 6px;
+  box-shadow: 0 3px 10px rgba(40, 25, 10, 0.25);
+  overflow: hidden;
+}
+.figure svg, .figure img { width: 100%; height: 100%; }
+.figure img { object-fit: cover; }
+.credit { margin: 0.5rem 0 0; color: var(--muted); font-size: 0.95rem; font-style: italic; }
+
+.about { margin-top: 1.75rem; max-width: 40rem; font-size: 1.25rem; line-height: 1.65; }
+.about p { margin: 0 0 1rem; }
+
+.panel {
+  background: var(--paper);
+  border: 1px solid var(--line); outline: 1px solid var(--gold); outline-offset: -6px;
+  border-radius: 4px;
+  padding: 1.5rem 1.6rem 1rem;
+}
+.panel h2, .known h2 { margin: 0 0 0.75rem; font: 600 1.05rem/1.2 var(--display); letter-spacing: 0.06em; color: var(--maroon-dark); }
+.meta { margin: 0; }
+.meta div { padding: 0.55rem 0; border-top: 1px solid var(--line); }
+.meta div:first-child { border-top: 0; padding-top: 0; }
+.meta dt { color: var(--muted); font-size: 0.95rem; font-style: italic; }
+.meta dd { margin: 0.05rem 0 0; font-size: 1.12rem; }
+.meta a { text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.meta a:hover { color: var(--maroon); }
+
+.known { margin-top: 1.75rem; }
+.known ul { margin: 0; padding-left: 1.2rem; }
+.known li { margin-bottom: 0.5rem; }
+.known li::marker { color: var(--gold); }
+
+/* ---------- Blueprint slots ---------- */
+.blueprints { margin-top: 2rem; max-width: 40rem; }
+.blueprints h2 { margin: 0 0 0.75rem; font: 600 1.05rem/1.2 var(--display); letter-spacing: 0.06em; color: var(--maroon-dark); }
+.bp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; }
+.bp { margin: 0; }
+.bp a { display: block; }
+.bp img { width: 100%; height: auto; background: #fff; border: 1px solid var(--forest-dark); border-bottom: 4px solid var(--gold); border-radius: 4px; }
+.bp-empty {
+  display: grid; place-items: center; text-align: center;
+  min-height: 11rem; padding: 1rem;
+  background-color: #1F3A5F;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.13) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.13) 1px, transparent 1px);
+  background-size: 20px 20px;
+  border: 2px dashed #9DB8D8; border-radius: 4px;
+  color: #DCE8F5;
+}
+.bp-empty p { margin: 0; font-size: 1rem; line-height: 1.5; }
+.bp-empty code { font-family: Courier, monospace; font-size: 0.85rem; color: #fff; overflow-wrap: anywhere; }

@@ -1,0 +1,344 @@
+[
+  {
+    "id": "pantheon",
+    "name": "Pantheon",
+    "city": "Rome",
+    "country": "Italy",
+    "century": 2,
+    "built": "c. 113–125 AD",
+    "architects": [
+      "Apollodorus of Damascus"
+    ],
+    "style": "Roman",
+    "theory": "Classical order and proportion",
+    "image": "images/pantheon.jpg",
+    "imageCredit": "",
+    "blueprints": [
+      "images/blueprints/pantheon.jpg"
+    ],
+    "summary": "A Roman temple whose unreinforced concrete dome stayed the largest in the world for about 1,300 years.",
+    "about": [
+      "The Pantheon was built in Rome under Emperor Hadrian on the site of an earlier temple by Marcus Agrippa. A deep columned portico leads into a circular hall covered by a single dome.",
+      "The design is often credited to Apollodorus of Damascus, though the attribution is debated. The hall's height to the oculus equals its diameter, so a sphere would fit exactly inside. It became a Christian church in the early 7th century and is still in use."
+    ],
+    "facts": [
+      "The dome is about 43 m across.",
+      "The oculus at the top is about 8 m wide and is the only source of daylight.",
+      "The concrete uses lighter material toward the top of the dome to reduce its weight."
+    ]
+  },
+  {
+    "id": "hagia-sophia",
+    "name": "Hagia Sophia",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "century": 6,
+    "built": "532–537 AD",
+    "architects": [
+      "Anthemius of Tralles",
+      "Isidore of Miletus"
+    ],
+    "style": "Byzantine",
+    "theory": "Centralized plan and symbolism of light",
+    "image": "images/hagia-sophia.jpg",
+    "imageCredit": "",
+    "blueprints": [
+      "images/blueprints/hagia-sophia.jpg"
+    ],
+    "summary": "A Byzantine church with a huge central dome that seems to float on a ring of windows.",
+    "about": [
+      "Emperor Justinian I commissioned Hagia Sophia in Constantinople after the earlier church on the site burned during the Nika riots. It was completed in under six years.",
+      "The central dome rests on pendentives, curved triangles that carry its weight down to four piers. After 1453 the building served as a mosque, from 1934 as a museum, and since 2020 as a mosque again."
+    ],
+    "facts": [
+      "The central dome is about 31 m in diameter.",
+      "It was the largest cathedral in the world for roughly 1,000 years.",
+      "The four minarets were added after 1453."
+    ]
+  },
+  {
+    "id": "parthenon",
+    "name": "Parthenon",
+    "city": "Athens",
+    "country": "Greece",
+    "century": -5,
+    "built": "447–432 BC",
+    "architects": [
+      "Ictinus",
+      "Callicrates"
+    ],
+    "style": "Ancient Greek (Doric)",
+    "theory": "Classical order and proportion",
+    "image": "images/parthenon.jpg",
+    "imageCredit": "",
+    "blueprints": [
+      "images/blueprints/parthenon.jpg"
+    ],
+    "summary": "The Doric temple to Athena on the Acropolis, with subtly curved lines that correct how the eye sees it.",
+    "about": [
+      "The Parthenon was built on the Athenian Acropolis as a temple to Athena. The sculptor Phidias oversaw its decoration under the statesman Pericles.",
+      "Its straight-looking lines are slightly curved: the steps bulge upward and the columns lean inward and swell, which corrects how the eye reads long straight lines. The building later served as a church and a mosque, and was badly damaged in 1687 when gunpowder stored inside exploded."
+    ],
+    "facts": [
+      "The outer colonnade has 8 columns on the short ends and 17 on the long sides.",
+      "It is built of Pentelic marble.",
+      "Much of its sculpture is divided between Athens and the British Museum in London."
+    ]
+  },
+  {
+    "id": "notre-dame",
+    "name": "Notre-Dame de Paris",
+    "city": "Paris",
+    "country": "France",
+    "century": 12,
+    "built": "1163 – c. 1345",
+    "architects": [
+      "Maurice de Sully",
+      "Jean de Chelles"
+    ],
+    "style": "Gothic",
+    "theory": "Gothic verticality and light",
+    "image": "images/notre-dame.jpg",
+    "imageCredit": "",
+    "blueprints": [
+      "images/blueprints/notre-dame.jpg"
+    ],
+    "summary": "A Gothic cathedral on the Île de la Cité, known for its flying buttresses and rose windows.",
+    "about": [
+      "Bishop Maurice de Sully began Notre-Dame in 1163. Building continued for nearly two centuries, and the master mason Jean de Chelles worked on the transept façades in the 1250s.",
+      "Flying buttresses carry the weight of the high walls outward, which allowed the builders to open the walls to tall windows. A fire in April 2019 destroyed the spire and much of the roof, and the cathedral reopened in December 2024."
+    ],
+    "facts": [
+      "The spire lost in 2019 was a 19th-century addition by Eugène Viollet-le-Duc.",
+      "The west façade has three portals under a gallery of kings.",
+      "Construction ran from 1163 to about 1345."
+    ]
+  },
+  {
+    "id": "alhambra",
+    "name": "Alhambra",
+    "city": "Granada",
+    "country": "Spain",
+    "century": 13,
+    "built": "13th–14th century",
+    "architects": [
+      "Nasrid dynasty"
+    ],
+    "style": "Islamic (Nasrid)",
+    "theory": "Islamic geometry and the paradise garden",
+    "image": "images/alhambra.jpg",
+    "imageCredit": "",
+    "blueprints": [
+      "images/blueprints/alhambra.jpg"
+    ],
+    "summary": "A hilltop palace-fortress of courtyards, water and carved stucco built by the Nasrid rulers of Granada.",
+    "about": [
+      "The Alhambra is a palace-fortress above Granada. Muhammad I, founder of the Nasrid dynasty, began work in the 13th century, and later rulers such as Yusuf I and Muhammad V added the palaces known today.",
+      "Its rooms are organized around courtyards with water. Surfaces are covered in carved stucco, tile mosaics and calligraphy built from repeating geometric patterns. After the conquest of Granada in 1492 it came under the Spanish crown."
+    ],
+    "facts": [
+      "The Court of the Lions has a fountain held up by twelve stone lions.",
+      "The Alhambra, Generalife and Albayzín are listed together as a UNESCO World Heritage Site (1984).",
+      "The name comes from the Arabic al-Hamra, meaning “the red one”."
+    ]
+  },
+  {
+    "id": "angkor-wat",
+    "name": "Angkor Wat",
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "century": 12,
+    "built": "Early 12th century",
+    "architects": [
+      "Unknown"
+    ],
+    "style": "Khmer",
+    "theory": "Temple-mountain cosmology",
+    "image": "images/angkor-wat.jpg",
+    "imageCredit": "",
+    "blueprints": [
+      "images/blueprints/angkor-wat.jpg"
+    ],
+    "summary": "A Khmer temple built as a model of Mount Meru, with rising galleries around a central tower.",
+    "about": [
+      "King Suryavarman II had Angkor Wat built as a Hindu temple dedicated to Vishnu. No architect is recorded.",
+      "The temple represents Mount Meru, home of the gods in Hindu cosmology: three rising galleries lead to a central tower, all inside a moat and an enclosing wall. Over the following centuries it became a Buddhist site, and it is still in religious use."
+    ],
+    "facts": [
+      "The site covers more than 160 hectares, including the moat.",
+      "The central tower rises about 65 m above the ground.",
+      "Long bas-relief walls show scenes from Hindu epics."
+    ]
+  },
+  {
+    "id": "taj-mahal",
+    "name": "Taj Mahal",
+    "city": "Agra",
+    "country": "India",
+    "century": 17,
+    "built": "1632–1653",
+    "architects": [
+      "Ustad Ahmad Lahori"
+    ],
+    "style": "Mughal",
+    "theory": "Charbagh garden and axial symmetry",
+    "image": "images/taj-mahal.jpg",
+    "imageCredit": "",
+    "blueprints": [
+      "images/blueprints/taj-mahal.jpg"
+    ],
+    "summary": "A white marble tomb at the end of a four-part garden, built by Shah Jahan for his wife.",
+    "about": [
+      "Emperor Shah Jahan commissioned the Taj Mahal as a tomb for his wife Mumtaz Mahal, who died in 1631. Ustad Ahmad Lahori is commonly named as the chief architect, though the records are incomplete.",
+      "The tomb stands at the end of a charbagh, a garden divided into four parts by water channels. The plan is mirrored left to right, and the four minarets are built leaning slightly outward."
+    ],
+    "facts": [
+      "The tomb with its finial is about 73 m high.",
+      "The white marble is inlaid with semi-precious stones.",
+      "It has been a UNESCO World Heritage Site since 1983."
+    ]
+  },
+  {
+    "id": "st-peters-basilica",
+    "name": "St. Peter's Basilica",
+    "city": "Vatican City",
+    "country": "Vatican City",
+    "century": 16,
+    "built": "1506–1626",
+    "architects": [
+      "Donato Bramante",
+      "Michelangelo",
+      "Carlo Maderno"
+    ],
+    "style": "Renaissance",
+    "theory": "Renaissance humanism and the centralized plan",
+    "image": "images/st-peters-basilica.jpg",
+    "imageCredit": "",
+    "blueprints": [
+      "images/blueprints/st-peters-basilica.jpg"
+    ],
+    "summary": "The Renaissance basilica whose dome by Michelangelo dominates the Rome skyline.",
+    "about": [
+      "Pope Julius II began the new St. Peter's in 1506 to replace the old Constantinian basilica. Bramante's plan was a Greek cross with a dome at the center.",
+      "Michelangelo took over in 1546 and designed the dome, which was completed after his death. In the early 17th century Carlo Maderno lengthened the nave and built the façade, which changed the plan from a centered one to a long one."
+    ],
+    "facts": [
+      "The inner dome is about 42 m wide.",
+      "The dome rises to about 136 m, including the cross.",
+      "The basilica is the burial place of many popes."
+    ]
+  },
+  {
+    "id": "villa-rotonda",
+    "name": "Villa Rotonda",
+    "city": "Vicenza",
+    "country": "Italy",
+    "century": 16,
+    "built": "Begun c. 1566",
+    "architects": [
+      "Andrea Palladio"
+    ],
+    "style": "Palladian",
+    "theory": "Palladian symmetry and proportion",
+    "image": "images/villa-rotonda.jpg",
+    "imageCredit": "",
+    "blueprints": [
+      "images/blueprints/villa-rotonda.jpg"
+    ],
+    "summary": "A square villa with a temple front on all four sides and a domed hall at the center.",
+    "about": [
+      "Andrea Palladio designed the Villa Capra, known as La Rotonda, for a retired papal official, Paolo Almerico. It stands on a low hill outside Vicenza and was built for views and entertaining rather than farming.",
+      "The plan is square, with an identical temple-front portico on each side, centered on a domed circular hall. The villa shaped Palladian architecture in Europe and North America, from Chiswick House in England to Monticello in Virginia."
+    ],
+    "facts": [
+      "Palladio published the villa in his Four Books of Architecture (1570).",
+      "All four sides have a portico, so there is no single front.",
+      "It is part of the UNESCO listing for Vicenza and the Palladian Villas of the Veneto (1994)."
+    ]
+  },
+  {
+    "id": "himeji-castle",
+    "name": "Himeji Castle",
+    "city": "Himeji",
+    "country": "Japan",
+    "century": 17,
+    "built": "1601–1609",
+    "architects": [
+      "Ikeda Terumasa"
+    ],
+    "style": "Japanese castle",
+    "theory": "Defensive planning",
+    "image": "images/himeji-castle.jpg",
+    "imageCredit": "",
+    "blueprints": [
+      "images/blueprints/himeji-castle.jpg"
+    ],
+    "summary": "A white-plastered castle keep reached through a maze of gates and winding paths.",
+    "about": [
+      "Ikeda Terumasa had the present main keep built at Himeji after the Battle of Sekigahara. The site had held a fortress for centuries before.",
+      "The castle was planned as a defensive maze: winding paths, many gates and narrow walls with openings for archers and gunners lead toward the keep. Its white plaster walls resist fire, and it is among the best preserved castles in Japan."
+    ],
+    "facts": [
+      "The main keep has five stories from the outside and six on the inside.",
+      "It was one of Japan's first UNESCO World Heritage Sites, listed in 1993.",
+      "Its nickname is White Heron Castle."
+    ]
+  },
+  {
+    "id": "sagrada-familia",
+    "name": "Sagrada Família",
+    "city": "Barcelona",
+    "country": "Spain",
+    "century": 19,
+    "built": "Begun 1882",
+    "architects": [
+      "Antoni Gaudí"
+    ],
+    "style": "Catalan Modernisme",
+    "theory": "Organic architecture",
+    "image": "images/sagrada-familia.jpg",
+    "imageCredit": "",
+    "blueprints": [
+      "images/blueprints/sagrada-familia.jpg"
+    ],
+    "summary": "Gaudí's church of branching columns and tall spires, under construction for over a century.",
+    "about": [
+      "Work started in 1882 under another architect. Antoni Gaudí took over in 1883 and spent the rest of his life on the project; he died in 1926.",
+      "Gaudí based the structure on nature. The interior columns branch like trees to carry the roof, and the forms use geometry such as hyperboloids and paraboloids. The church is paid for largely by donations and ticket sales, and building has continued for more than a century."
+    ],
+    "facts": [
+      "The finished design calls for 18 towers.",
+      "The crypt and the Nativity façade are part of a UNESCO listing of Gaudí's works.",
+      "Gaudí is buried in the crypt."
+    ]
+  },
+  {
+    "id": "villa-savoye",
+    "name": "Villa Savoye",
+    "city": "Poissy",
+    "country": "France",
+    "century": 20,
+    "built": "1928–1931",
+    "architects": [
+      "Le Corbusier",
+      "Pierre Jeanneret"
+    ],
+    "style": "Modernism",
+    "theory": "Five points of the new architecture",
+    "image": "images/villa-savoye.jpg",
+    "imageCredit": "",
+    "blueprints": [
+      "images/blueprints/villa-savoye.jpg"
+    ],
+    "summary": "A white house lifted on slender columns that put Le Corbusier's five points into practice.",
+    "about": [
+      "Le Corbusier and Pierre Jeanneret designed the villa as a weekend house for the Savoye family outside Paris.",
+      "It shows all five points Le Corbusier set out in the 1920s: a building lifted on pilotis, a free plan, a free façade, ribbon windows and a roof garden. A ramp leads from the entrance to the main living floor."
+    ],
+    "facts": [
+      "The main floor is lifted on slender concrete columns.",
+      "The house fell into disrepair after the war and was restored later.",
+      "It is part of the 2016 UNESCO listing The Architectural Work of Le Corbusier."
+    ]
+  }
+]

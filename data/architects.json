@@ -1,0 +1,299 @@
+[
+  {
+    "id": "apollodorus-of-damascus",
+    "name": "Apollodorus of Damascus",
+    "lived": "Active late 1st to early 2nd century AD",
+    "origin": "Damascus, Roman Syria",
+    "role": "Architect and military engineer",
+    "summary": [
+      "Apollodorus of Damascus was the leading architect and engineer of Emperor Trajan. He is best known for the great bridge Trajan built over the Danube and for Trajan's Forum in Rome, which included the Basilica Ulpia.",
+      "Ancient sources say he later fell out of favor with Emperor Hadrian, and some later accounts say he was put to death, though the details are uncertain. Some scholars also credit him with the design of the Pantheon, but that is debated."
+    ],
+    "style": "His work belongs to Imperial Roman architecture: large vaulted spaces in concrete and brick, strong engineering, and monumental public buildings. A treatise on siege engines is also attributed to him, which shows how closely his architecture was tied to practical engineering.",
+    "works": [
+      "Trajan's Bridge over the Danube",
+      "Trajan's Forum, Rome",
+      "Trajan's Column (attributed)",
+      "Pantheon, Rome (attributed, debated)"
+    ]
+  },
+  {
+    "id": "anthemius-of-tralles",
+    "name": "Anthemius of Tralles",
+    "lived": "c. 474 to before 558",
+    "origin": "Tralles, Asia Minor (now Aydın, Turkey)",
+    "role": "Mathematician and architect",
+    "summary": [
+      "Anthemius was a Greek mathematician and architect from Tralles in Asia Minor. Emperor Justinian I chose him, together with Isidore of Miletus, to design Hagia Sophia in Constantinople, which was built between 532 and 537.",
+      "He was valued as a scientist as much as a builder: he wrote on geometry and on burning mirrors. He is thought to have died before the first partial collapse of the dome in 558."
+    ],
+    "style": "A mathematician's architecture. At Hagia Sophia he and Isidore joined a basilica to a huge central dome carried on pendentives, producing one vast interior lit by a ring of windows at the base of the dome. Byzantine design is built on geometry in this way.",
+    "works": [
+      "Hagia Sophia, Constantinople (with Isidore of Miletus)",
+      "Writings on geometry and mirrors"
+    ]
+  },
+  {
+    "id": "isidore-of-miletus",
+    "name": "Isidore of Miletus",
+    "lived": "Active 6th century AD",
+    "origin": "Miletus, Asia Minor",
+    "role": "Mathematician and architect",
+    "summary": [
+      "Isidore of Miletus was a Greek mathematician and engineer who worked with Anthemius of Tralles on Hagia Sophia and remained one of Justinian's chief builders.",
+      "The dome of Hagia Sophia partly collapsed after an earthquake in 558. It was rebuilt by his nephew, Isidore the Younger, with a higher profile that is essentially the dome seen today. Isidore of Miletus is also remembered for his part in collecting the works of Archimedes."
+    ],
+    "style": "Like Anthemius he worked in a mathematical, geometric way. The central problem was how to carry a very large dome on four piers, which Byzantine builders solved with pendentives and heavy supporting masses.",
+    "works": [
+      "Hagia Sophia, Constantinople (with Anthemius of Tralles)",
+      "Collection of the works of Archimedes"
+    ]
+  },
+  {
+    "id": "ictinus",
+    "name": "Ictinus",
+    "lived": "Active 5th century BC",
+    "origin": "Athens, Greece",
+    "role": "Architect",
+    "summary": [
+      "Ictinus was one of the architects of the Parthenon on the Athenian Acropolis, working with Callicrates under the statesman Pericles and the sculptor Phidias. Ancient writers say he also wrote a book about the Parthenon, which has not survived.",
+      "He is also credited with the Temple of Apollo Epicurius at Bassae and the Telesterion, the great hall of the Mysteries at Eleusis."
+    ],
+    "style": "Ictinus worked in the Doric order but gave it unusual lightness, mixing in Ionic elements such as the continuous frieze inside the colonnade. The Parthenon's slight curves, called refinements, show a close interest in how a building looks to the eye.",
+    "works": [
+      "Parthenon, Athens (with Callicrates)",
+      "Temple of Apollo Epicurius, Bassae (attributed)",
+      "Telesterion, Eleusis (attributed)"
+    ]
+  },
+  {
+    "id": "callicrates",
+    "name": "Callicrates",
+    "lived": "Active 5th century BC",
+    "origin": "Athens, Greece",
+    "role": "Architect",
+    "summary": [
+      "Callicrates was an Athenian architect who worked with Ictinus on the Parthenon. He is also credited with the small Temple of Athena Nike on the Acropolis and with work on the Long Walls that linked Athens to its port at Piraeus."
+    ],
+    "style": "His name is linked with the clear, balanced marble architecture of Athens under Pericles, in both the refined Doric of the Parthenon and the Ionic order of the Temple of Athena Nike.",
+    "works": [
+      "Parthenon, Athens (with Ictinus)",
+      "Temple of Athena Nike, Athens (attributed)",
+      "Long Walls of Athens (attributed)"
+    ]
+  },
+  {
+    "id": "maurice-de-sully",
+    "name": "Maurice de Sully",
+    "lived": "c. 1120 to 1196",
+    "origin": "Near Sully-sur-Loire, France",
+    "role": "Bishop of Paris who began Notre-Dame",
+    "summary": [
+      "Maurice de Sully was Bishop of Paris from 1160 until his death. He was not an architect but the churchman who decided to replace the old cathedral. Work on Notre-Dame began in 1163 under his direction.",
+      "By the time he died, the choir was finished and work on the nave had begun. The designer of the original plan is not recorded, so Sully is named here as the founder and patron."
+    ],
+    "style": "Sully's Notre-Dame is an early Gothic design: a tall church full of light, with pointed arches, rib vaults and, as work went on, flying buttresses.",
+    "works": [
+      "Notre-Dame de Paris (founder of the new cathedral)"
+    ]
+  },
+  {
+    "id": "jean-de-chelles",
+    "name": "Jean de Chelles",
+    "lived": "Active mid-13th century",
+    "origin": "Chelles, near Paris, France",
+    "role": "Master mason",
+    "summary": [
+      "Jean de Chelles was a master mason who worked on Notre-Dame de Paris in the middle of the 13th century. A dated inscription records that he began the south transept façade in 1258, and he is also linked to the north transept façade.",
+      "The transept façades are among the finest parts of the cathedral."
+    ],
+    "style": "He worked in the Rayonnant phase of Gothic architecture: walls opened up with large windows, such as the transept rose windows, and fine detail carved in thin bars of stone.",
+    "works": [
+      "Notre-Dame de Paris, transept façades"
+    ]
+  },
+  {
+    "id": "nasrid-dynasty",
+    "name": "Nasrid dynasty",
+    "lived": "1230 to 1492",
+    "origin": "Emirate of Granada, Spain",
+    "role": "Ruling dynasty and builders of the Alhambra",
+    "summary": [
+      "The Nasrids ruled the Emirate of Granada, the last Muslim state in the Iberian Peninsula, from 1230 until its conquest by Castile and Aragon in 1492. Muhammad I, the founder, began the Alhambra above Granada in the 13th century, and later rulers, above all Yusuf I and Muhammad V in the 14th century, built most of its famous palaces.",
+      "The individual designers are mostly unknown, so on ArchLibrary the dynasty stands in for the architect. Court poets such as Ibn Zamrak wrote verses that are carved into the walls."
+    ],
+    "style": "Nasrid architecture favors plain exteriors and rich interiors: rooms around courtyards with pools, walls covered in carved stucco, tile mosaics and calligraphy, slender columns and honeycomb (muqarnas) vaults, built of light materials such as brick, wood and plaster.",
+    "works": [
+      "Alhambra, Granada",
+      "Generalife, Granada"
+    ]
+  },
+  {
+    "id": "ustad-ahmad-lahori",
+    "name": "Ustad Ahmad Lahori",
+    "lived": "c. 1580 to 1649",
+    "origin": "Lahore, Mughal Empire",
+    "role": "Mughal architect",
+    "summary": [
+      "Ustad Ahmad Lahori was an architect at the court of Emperor Shah Jahan. Records of the period name him as the chief designer of the Taj Mahal, built in Agra from 1632 to 1653, although the Taj was the work of a large team of designers and craftsmen.",
+      "He is also credited with the Red Fort in Delhi."
+    ],
+    "style": "Mughal architecture under Shah Jahan: white marble, strict symmetry, bulbous domes, slender minarets, inlay of semi-precious stones, and gardens divided into four parts (charbagh).",
+    "works": [
+      "Taj Mahal, Agra",
+      "Red Fort, Delhi (attributed)"
+    ]
+  },
+  {
+    "id": "donato-bramante",
+    "name": "Donato Bramante",
+    "lived": "1444 to 1514",
+    "origin": "Near Urbino, Italy",
+    "role": "Architect and painter",
+    "summary": [
+      "Donato Bramante began as a painter in Urbino and turned to architecture in Milan. From about 1499 he worked in Rome, where he became the central figure of the High Renaissance under Pope Julius II.",
+      "In 1506 Julius II chose Bramante's design for a new St. Peter's, a domed Greek-cross plan. He died in 1514 and later architects changed the plan, but his idea of a great dome over a centered space survived."
+    ],
+    "style": "Bramante revived the forms of ancient Rome in a clear, monumental way: classical orders, round arches, domes and centered plans built on circles and squares. His small Tempietto in Rome is regarded as a model of this ideal.",
+    "works": [
+      "Tempietto, San Pietro in Montorio, Rome",
+      "Cortile del Belvedere, Vatican",
+      "Santa Maria presso San Satiro, Milan",
+      "St. Peter's Basilica (first design)"
+    ]
+  },
+  {
+    "id": "michelangelo",
+    "name": "Michelangelo",
+    "lived": "1475 to 1564",
+    "origin": "Caprese, Italy; worked in Florence and Rome",
+    "role": "Sculptor, painter and architect",
+    "summary": [
+      "Michelangelo Buonarroti is best known as a sculptor and painter, with works such as the David and the ceiling of the Sistine Chapel. He turned to architecture seriously in his later career.",
+      "In 1546 Pope Paul III made him architect of St. Peter's. He simplified Bramante's plan and designed the dome, working on the project until his death in 1564. The dome was finished after he died."
+    ],
+    "style": "Michelangelo treated architecture like sculpture: strong, muscular forms, columns and pilasters that seem to push forward, and unexpected combinations of classical parts. He is often linked with the move from the Renaissance toward Mannerism.",
+    "works": [
+      "Laurentian Library, Florence",
+      "Capitoline Hill (Campidoglio), Rome",
+      "Dome of St. Peter's Basilica",
+      "Medici Chapel (New Sacristy), Florence"
+    ]
+  },
+  {
+    "id": "carlo-maderno",
+    "name": "Carlo Maderno",
+    "lived": "1556 to 1629",
+    "origin": "Capolago (now in Switzerland); worked in Rome",
+    "role": "Architect",
+    "summary": [
+      "Carlo Maderno was a Swiss-born architect who made his career in Rome and was a key figure in the shift from Renaissance to Baroque. He became architect of St. Peter's in 1603.",
+      "There he lengthened the centered plan into a long nave and built the façade, completed in 1612. This gave the church its present form, although critics have long noted that the long nave partly hides the dome when seen from the front."
+    ],
+    "style": "Early Baroque: stronger projections, paired columns, and façades that build in depth toward the center, drawing the eye to the main door. His façade of Santa Susanna in Rome is a model of this approach.",
+    "works": [
+      "Façade of Santa Susanna, Rome",
+      "Nave and façade of St. Peter's Basilica",
+      "Palazzo Barberini, Rome (begun by Maderno, completed by others)"
+    ]
+  },
+  {
+    "id": "andrea-palladio",
+    "name": "Andrea Palladio",
+    "lived": "1508 to 1580",
+    "origin": "Padua, Italy; worked in Vicenza and Venice",
+    "role": "Architect",
+    "summary": [
+      "Andrea Palladio was born in Padua and made his career in Vicenza and Venice. His patron Gian Giorgio Trissino encouraged him to study ancient Roman buildings, and he went on to design palaces, churches and many villas for the Venetian nobility.",
+      "In 1570 he published The Four Books of Architecture. The book carried his ideas across Europe and America and gave rise to Palladianism, which influenced architects such as Inigo Jones and Thomas Jefferson."
+    ],
+    "style": "Palladian architecture: calm symmetry, proportions based on simple ratios, temple-front porticoes on houses, and clear rooms arranged around a central axis. Plain materials such as plastered brick let the proportions do the work.",
+    "works": [
+      "Villa Rotonda, Vicenza",
+      "Basilica Palladiana, Vicenza",
+      "San Giorgio Maggiore, Venice",
+      "Il Redentore, Venice"
+    ]
+  },
+  {
+    "id": "ikeda-terumasa",
+    "name": "Ikeda Terumasa",
+    "lived": "1565 to 1613",
+    "origin": "Japan",
+    "role": "Feudal lord (daimyo) and castle builder",
+    "summary": [
+      "Ikeda Terumasa was a daimyo, a feudal lord, who fought on the winning side at the Battle of Sekigahara in 1600. As a reward he received Harima Province, which included Himeji.",
+      "He was not an architect in the modern sense. He commissioned the large rebuilding of Himeji Castle between 1601 and 1609, which produced the white main keep seen today. The names of the carpenters and designers are not recorded, so he is listed here as the builder in the sense of patron."
+    ],
+    "style": "Castle architecture of the early Edo period: stone bases, tiered wooden keeps covered in fire-resistant white plaster, and layered defenses of winding paths and gates. Himeji is the classic example.",
+    "works": [
+      "Himeji Castle, main keep (commissioned)"
+    ]
+  },
+  {
+    "id": "antoni-gaudi",
+    "name": "Antoni Gaudí",
+    "lived": "1852 to 1926",
+    "origin": "Catalonia, Spain (born in Reus or Riudoms)",
+    "role": "Architect",
+    "summary": [
+      "Antoni Gaudí was a Catalan architect who spent most of his career in Barcelona. He became the best-known figure of Catalan Modernisme, working for patrons such as the industrialist Eusebi Güell.",
+      "In his last years he devoted himself almost entirely to the Sagrada Família. He was struck by a tram in 1926 and died a few days later, and he is buried in the crypt. Seven of his works are part of UNESCO World Heritage listings."
+    ],
+    "style": "Gaudí took his forms from nature: branching columns, spiral towers, and curved surfaces known as hyperboloids and paraboloids. He tested structures with hanging chain models and covered surfaces in colorful broken-tile mosaic called trencadís. His buildings avoid straight lines and flat decoration.",
+    "works": [
+      "Casa Batlló, Barcelona",
+      "Casa Milà (La Pedrera), Barcelona",
+      "Park Güell, Barcelona",
+      "Sagrada Família, Barcelona"
+    ]
+  },
+  {
+    "id": "le-corbusier",
+    "name": "Le Corbusier",
+    "lived": "1887 to 1965",
+    "origin": "La Chaux-de-Fonds, Switzerland; worked in France",
+    "role": "Architect, planner and writer",
+    "summary": [
+      "Le Corbusier was the name used by Charles-Édouard Jeanneret, a Swiss-born architect who became a French citizen. He was one of the most influential architects of the 20th century, a leading voice of Modernism through his buildings, his plans for cities and his writing, including Towards an Architecture (1923).",
+      "In 1927 he set out his Five Points of a New Architecture, which he put into practice at the Villa Savoye. Later work includes the Unité d'Habitation in Marseille, the chapel at Ronchamp, and the planning of Chandigarh in India."
+    ],
+    "style": "Modernism: concrete frames that free the walls from carrying loads, so rooms can be arranged openly. His five points are pilotis, a free plan, a free façade, ribbon windows and a roof garden. Later he moved to a rougher, sculptural use of concrete.",
+    "works": [
+      "Villa Savoye, Poissy",
+      "Unité d'Habitation, Marseille",
+      "Notre-Dame du Haut, Ronchamp",
+      "Chandigarh master plan and Capitol Complex, India"
+    ]
+  },
+  {
+    "id": "pierre-jeanneret",
+    "name": "Pierre Jeanneret",
+    "lived": "1896 to 1967",
+    "origin": "Geneva, Switzerland",
+    "role": "Architect and furniture designer",
+    "summary": [
+      "Pierre Jeanneret was a Swiss architect and the cousin of Le Corbusier. The two worked together from 1922 to 1940, and he shared in the design of buildings such as the Villa Savoye.",
+      "After the war he went to India as one of the chief architects of Chandigarh, where he lived and worked for more than a decade, designing houses, schools, public buildings and furniture."
+    ],
+    "style": "Modern and practical: concrete and brick in simple forms suited to the climate, and plain, sturdy furniture of teak and cane that is now collected around the world.",
+    "works": [
+      "Villa Savoye, Poissy (with Le Corbusier)",
+      "Housing, schools and university buildings, Chandigarh",
+      "Chandigarh chairs and furniture"
+    ]
+  },
+  {
+    "id": "unknown",
+    "name": "Unknown",
+    "lived": "Not recorded",
+    "origin": "Not recorded",
+    "role": "Builders not recorded",
+    "summary": [
+      "For some great buildings no architect is named in any surviving record. Angkor Wat is the example in this collection: King Suryavarman II ordered the temple, but the names of the people who designed and built it are not known.",
+      "Historians study such buildings through their plans, their carving and the inscriptions that survive, rather than through a named designer."
+    ],
+    "style": "Without a named designer, the style is described by the culture that built it. Angkor Wat is a model of Khmer temple architecture: a temple mountain with rising galleries, lotus-bud towers and long carved walls.",
+    "works": []
+  }
+]

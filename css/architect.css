@@ -1,0 +1,9 @@
+/* Architect page (also uses building.css for the panel and details list) */
+.style-box { margin-top: 1.75rem; max-width: 40rem; padding: 1.1rem 1.4rem 0.4rem; background: var(--paper); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 4px; }
+.style-box h2 { margin: 0 0 0.5rem; font: 600 1.05rem/1.2 var(--display); letter-spacing: 0.06em; color: var(--maroon-dark); }
+.style-box p { margin: 0 0 1rem; font-size: 1.15rem; line-height: 1.65; }
+
+.his-buildings { margin-top: 3rem; padding-top: 1.75rem; border-top: 3px double var(--gold); }
+.his-buildings > h2 { margin: 0 0 1.5rem; font: 600 1.3rem/1.2 var(--display); letter-spacing: 0.05em; color: var(--maroon-dark); }
+.more { margin: 1.5rem 0 0; font-style: italic; }
+.more a { color: var(--maroon); }

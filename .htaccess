@@ -1,0 +1,3 @@
+# Apache / XAMPP settings
+DirectoryIndex index.html
+Options -Indexes

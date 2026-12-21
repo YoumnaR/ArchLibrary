@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- Architect page: summary, his style, his works and his buildings as cards. -->
+<html lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Architect | ArchLibrary</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" />
+  <!-- styles: base.css is shared by every page -->
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/building.css" />
+  <link rel="stylesheet" href="css/architect.css" />
+</head>
+<body>
+  <!-- Topbar: logo and name, search box, navigation (the same on every page) -->
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <img class="brand-mark" src="images/logo.svg" alt="" width="34" height="34" />
+      <span class="brand-name">ArchLibrary</span>
+    </a>
+    <form class="search" id="search-form" role="search" action="index.html" method="get">
+      <label class="sr-only" for="search-input">Search buildings</label>
+      <input id="search-input" name="q" type="search" placeholder="Search by name, city, architect or style" autocomplete="off" />
+      <button class="search-btn" type="submit" aria-label="Search"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg></button>
+    </form>
+    <nav class="nav" aria-label="Main">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" id="account-link" href="login.html">Log in</a>
+      <a class="nav-link" id="signup-link" href="signup.html">Sign up</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <a class="crumb" href="index.html">Back to all buildings</a>
+    <!-- js/architect.js fills this container with the architect -->
+    <div id="architect"><p class="count">Loading…</p></div>
+  </main>
+
+  <!-- Card template: JavaScript copies this block once for every building (see OB.createCard in js/common.js) -->
+  <template id="card-template">
+    <article class="card">
+      <a class="card-link" href="#">
+        <div class="card-art"></div>
+        <div class="card-body">
+          <h2 class="card-title"></h2>
+          <p class="card-place"></p>
+          <p class="card-meta"><span class="card-century"></span><span class="card-style"></span></p>
+        </div>
+      </a>
+      <button class="save-btn" type="button" aria-pressed="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z" /></svg></button>
+    </article>
+  </template>
+
+  <!-- scripts: common.js (shared) first, then the script for this page -->
+  <script src="js/common.js"></script>
+  <script src="js/architect.js"></script>
+</body>
+</html>

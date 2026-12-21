@@ -1,0 +1,12 @@
+/* Account page */
+.account-head {
+  display: flex; justify-content: space-between; align-items: end; gap: 1rem 2rem; flex-wrap: wrap;
+  padding-bottom: 1.5rem; margin-bottom: 2rem;
+  border-bottom: 3px double var(--gold);
+}
+.profile { display: flex; gap: 2rem; flex-wrap: wrap; margin: 0.9rem 0 0; }
+.profile dt { color: var(--muted); font-size: 0.95rem; font-style: italic; }
+.profile dd { margin: 0; }
+.saved-title { margin: 0 0 1.5rem; font: 600 1.3rem/1.2 var(--display); letter-spacing: 0.05em; color: var(--maroon-dark); }
+.empty { max-width: 30rem; padding: 1rem 0; }
+.empty p { margin: 0 0 1rem; }
